@@ -1,0 +1,11 @@
+
+### **requirements.txt** (Dependencias)
+
+```txt
+# Dependencias para el Buscador DFS
+# Ejecutar: pip install -r requirements.txt
+
+# Tkinter viene incluido con Python, no necesita instalación
+# matplotlib opcional para gráficas
+matplotlib>=3.0.0
+numpy>=1.18.0

@@ -1,0 +1,68 @@
+🎮 Cómo usar
+Ejecuta el programa con python BuscadorDFS.py
+
+Genera un laberinto haciendo clic en "Nuevo"
+
+Inicia la búsqueda con el botón "Buscar"
+
+Observa cómo el algoritmo explora el laberinto:
+
+🟨 Amarillo: Celdas visitadas
+
+🟦 Azul: Camino solución
+
+Analiza los resultados en las pestañas:
+
+📊 Resultados: Estadísticas básicas
+
+📝 Explicación: Paso a paso del camino
+
+📈 Estadísticas: Métricas detalladas
+
+Ajusta la velocidad para ver el algoritmo en cámara lenta
+
+Modifica paredes haciendo clic en las celdas
+
+📊 Leyenda de colores
+Color	Significado
+🟩	Inicio (Start)
+🟥	Fin (End)
+🟨	Celda visitada durante la búsqueda
+🟦	Camino solución
+⬛	Pared
+⬜	Camino libre (no explorado)
+🔬 Algoritmo DFS
+La Búsqueda en Profundidad (Depth-First Search) es un algoritmo que explora un grafo o árbol:
+
+Comienza en el nodo inicial
+
+Explora profundamente un camino antes de retroceder
+
+Utiliza backtracking cuando encuentra un callejón sin salida
+
+Continúa hasta encontrar el objetivo o explorar todo
+
+Complejidad
+Tiempo: O(V + E) donde V = vértices, E = aristas
+
+Espacio: O(h) donde h = profundidad máxima
+
+📈 Métricas calculadas
+Tiempo de ejecución en milisegundos
+
+Nodos visitados durante la búsqueda
+
+Longitud del camino encontrado
+
+Eficiencia comparada con la ruta óptima
+
+Distribución de movimientos (derecha, izquierda, arriba, abajo)
+
+Backtracks realizados
+
+🛠️ Tecnologías utilizadas
+Python 3 - Lenguaje de programación
+
+Tkinter - Interfaz gráfica
+
+Matplotlib (opcional) - Gráficas estadísticas
